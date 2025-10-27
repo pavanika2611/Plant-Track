@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlantTrack – Medicinal Plantation Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🌿 PlantTrack</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#form">Add Plant</a>
+      <a href="#dashboard">Dashboard</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section">
+    <h2>Welcome to PlantTrack</h2>
+    <p>
+      A simple web app to record, analyze, and report medicinal and Ayurvedic plantation activities.
+      Designed to promote environmental awareness and natural health practices.
+    </p>
+  </section>
+
+  <!-- Form Section -->
+  <section id="form" class="section">
+    <h2>Add Plantation Entry</h2>
+    <form id="plantForm">
+      <label>Plant Name</label>
+      <input type="text" id="plantName" placeholder="Enter plant name" required />
+
+      <label>Location</label>
+      <input type="text" id="location" placeholder="Enter location" required />
+
+      <label>Date Planted</label>
+      <input type="date" id="date" required />
+
+      <label>Condition</label>
+      <select id="condition">
+        <option>Healthy</option>
+        <option>Needs Care</option>
+        <option>Dead</option>
+      </select>
+
+      <button type="submit">Add Record</button>
+    </form>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section id="dashboard" class="section">
+    <h2>Plantation Dashboard</h2>
+
+    <div class="stats">
+      <div class="card">
+        <h3>Total Plants</h3>
+        <p id="totalCount">0</p>
+      </div>
+      <div class="card">
+        <h3>Healthy Plants</h3>
+        <p id="healthyCount">0</p>
+      </div>
+      <div class="card">
+        <h3>Survival Rate</h3>
+        <p id="survivalRate">0%</p>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="plantChart"></canvas>
+    </div>
+
+    <table id="plantTable">
+      <thead>
+        <tr>
+          <th>Plant</th>
+          <th>Location</th>
+          <th>Date</th>
+          <th>Condition</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 PlantTrack | Medicinal Plantation Monitoring System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
